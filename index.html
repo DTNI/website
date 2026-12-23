@@ -153,15 +153,15 @@
         <div class="row">
           <div class="col-lg-6 mb-4">
             <div class="fund-card">
-              <h3 data-i18n="fund-aum">Total AUM</h3>
-              <p data-i18n="fund-unit">&#8361; billion, 2015&ndash;2023</p>
+              <h3 data-i18n="fund-aum">Cumulative AUM</h3>
+              <p data-i18n="fund-unit">&#8361; billion, 2015&ndash;2025</p>
               <div class="fund-chart"><canvas id="aum_amount" role="img"></canvas></div>
             </div>
           </div>
           <div class="col-lg-6 mb-4">
             <div class="fund-card">
-              <h3 data-i18n="fund-invested">Total Investments</h3>
-              <p data-i18n="fund-unit">&#8361; billion, 2015&ndash;2023</p>
+              <h3 data-i18n="fund-invested">Cumulative Investments</h3>
+              <p data-i18n="fund-unit">&#8361; billion, 2015&ndash;2025</p>
               <div class="fund-chart"><canvas id="invested_amount" role="img"></canvas></div>
             </div>
           </div>
@@ -169,29 +169,30 @@
         <div class="row">
           <div class="col-6 col-lg-3 mb-4">
             <div class="fund-card fund-stat">
-              <span class="value count" data-i18n="stat-aum-value">&#8361;443 Billion+</span>
+              <span class="value count" data-i18n="stat-aum-value">&#8361;451.1 Billion</span>
               <span class="label" data-i18n="stat-aum">AUM</span>
             </div>
           </div>
           <div class="col-6 col-lg-3 mb-4">
             <div class="fund-card fund-stat">
-              <span class="value count" data-i18n="stat-invested-value">&#8361;360 Billion+</span>
+              <span class="value count" data-i18n="stat-invested-value">&#8361;355.9 Billion</span>
               <span class="label" data-i18n="stat-invested">Investments</span>
             </div>
           </div>
           <div class="col-6 col-lg-3 mb-4">
             <div class="fund-card fund-stat">
-              <span class="value count" data-i18n="stat-exits-value">29+</span>
+              <span class="value count" data-i18n="stat-exits-value">31+</span>
               <span class="label" data-i18n="stat-exits">IPOs &amp; Exits</span>
             </div>
           </div>
           <div class="col-6 col-lg-3 mb-4">
             <div class="fund-card fund-stat">
-              <span class="value count" data-i18n="stat-unicorns-value">10</span>
+              <span class="value count" data-i18n="stat-unicorns-value">11</span>
               <span class="label" data-i18n="stat-unicorns">Unicorns</span>
             </div>
           </div>
         </div>
+        <p class="fund-note" data-i18n="fund-asof">As of year-end 2025</p>
       </div>
     </section>
 
@@ -284,9 +285,35 @@
     <!-- ======= History Section ======= -->
     <section class="section-bg">
       <div class="timeline" data-aos="fade-up">
+        <div class="timeline-container timeline-right">
+          <div class="timeline-content">
+            <h2>2026</h2>
+            <p>March</p>
+            <h5 data-i18n="history-2026-03-2">Registered as General Partner of Private Equity Funds</h5>
+            <h5 data-i18n="history-2026-03-1">Liquidated DTN Robotech Investment Fund No. 1</h5>
+          </div>
+        </div>
+        <div class="timeline-container timeline-left">
+          <div class="timeline-content">
+            <h2>2025</h2>
+            <p>December</p>
+            <h5 data-i18n="history-2025-12">Startup Korea KOLMAR-DTNI K-Beauty Fund</h5>
+          </div>
+        </div>
+        <div class="timeline-container timeline-right">
+          <div class="timeline-content">
+            <h2>2024</h2>
+            <p>December</p>
+            <h5 data-i18n="history-2024-12">Startup Korea IBK-DTNI Secondary Fund</h5>
+            <p>August</p>
+            <h5 data-i18n="history-2024-08">DTN Robotech Investment Fund No. 1</h5>
+          </div>
+        </div>
         <div class="timeline-container timeline-left">
           <div class="timeline-content">
             <h2>2023</h2>
+            <p>November</p>
+            <h5 data-i18n="history-2023-11">DTN Growth 2023 Investment Fund</h5>
             <p>August</p>
             <h5 data-i18n="history-2023-08">IBK Scale-up Gyeonggi G-Fund (₩50B)</h5>
             <p>February</p>
@@ -1497,7 +1524,7 @@
     // ---- Fund growth charts ----
     // Amounts are in KRW 100 million (억원). Korean shows them as they are, English in KRW billion.
     // Both charts share one scale so their bars can be compared.
-    var FUND_YEARS = ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023'];
+    var FUND_YEARS = ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'];
     var FUND_FORMATS = {
       'ko': {
         divisor: 1,
@@ -1584,8 +1611,8 @@
     }
 
     var fundCharts = [
-      growthChart('aum_amount', [380, 1200, 1700, 1850, 1850, 2500, 3032, 3330, 3954]),
-      growthChart('invested_amount', [80, 300, 550, 810, 1300, 1640, 2098, 2554, 2718])
+      growthChart('aum_amount', [348, 691, 1061, 1849, 1849, 2632, 3032, 3332, 3954, 4311, 4511]),
+      growthChart('invested_amount', [57, 289, 520, 822, 1292, 1640, 2043, 2499, 2718, 3093, 3559])
     ];
 
     // Redraws both charts in the given language. Call after the page text has been translated.
@@ -1595,7 +1622,7 @@
         var values = chart.fundAmounts.map(function (v) { return v / fundFormat.divisor; });
         var card = chart.canvas.closest('.fund-card');
         chart.data.datasets[0].data = values;
-        chart.options.scales.y.max = 4000 / fundFormat.divisor;
+        chart.options.scales.y.max = 5000 / fundFormat.divisor;
         chart.options.scales.y.ticks.stepSize = 1000 / fundFormat.divisor;
         chart.canvas.setAttribute('aria-label',
           card.querySelector('h3').textContent + ' (' + card.querySelector('p').textContent + '): ' +
@@ -1612,20 +1639,28 @@
       fundCharts.forEach(function (chart) { chart.update('none'); });
     });
 
+    // '4,511' or '451.1' part of the way there, with the same number of decimals.
+    function countText(number, progress) {
+      var decimals = (number.split('.')[1] || '').length;
+      return (Number(number.replace(/,/g, '')) * progress).toLocaleString('en-US', {
+        minimumFractionDigits: decimals, maximumFractionDigits: decimals
+      });
+    }
+
     // Counts each figure up to the number in its text, once, after the first translation.
     var countFrame = null, counted = false;
     function countUp() {
       if (counted || reducedMotion) return;
       counted = true;
       var items = Array.from(document.getElementsByClassName('count')).map(function (el) {
-        return { el: el, text: el.textContent, target: Number(el.textContent.match(/[\d,]+/)[0].replace(/,/g, '')) };
+        return { el: el, text: el.textContent, number: el.textContent.match(/[\d,.]+/)[0] };
       });
       var start = performance.now();
       function step(now) {
         var progress = Math.min(1, (now - start) / 1500);
         items.forEach(function (item) {
           item.el.textContent = progress === 1 ? item.text :
-            item.text.replace(/[\d,]+/, Math.round(item.target * progress).toLocaleString('en-US'));
+            item.text.replace(item.number, countText(item.number, progress));
         });
         countFrame = progress < 1 ? requestAnimationFrame(step) : null;
       }

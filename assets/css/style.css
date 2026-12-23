@@ -1622,6 +1622,13 @@ section {
   color: #605e5c;
 }
 
+.fund-note {
+  margin: 0;
+  font-size: 13px;
+  text-align: right;
+  color: #605e5c;
+}
+
 .fund-chart {
   position: relative;
   height: 280px;
