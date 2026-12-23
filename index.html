@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ko">
 
 <head>
   <meta charset="utf-8">
@@ -49,7 +49,7 @@
         <h5 style="font-weight: bold;">(주)디티앤인베스트먼트</h5>
       </div>
       <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">닫기</button>
       </div>
     </div>
   </div>
@@ -73,7 +73,7 @@
           <li><a data-i18n="team" class="nav-link scrollto" href="#team">Team</a></li>
           <li><a data-i18n="contact" class="nav-link scrollto" href="#contact">Contact</a></li>
           <li><a data-i18n="notice" class="nav-link scrollto" href="#notice">Notice</a></li>
-          <li><a id="lang-switch" class="nav-link scrollto" href="#translate"><i class="bi bi-translate"></i></a></li>
+          <li><a id="lang-switch" class="nav-link scrollto" href="#translate" title="한국어 / English" aria-label="한국어 / English"><i class="bi bi-translate"></i></a></li>
         </ul>
         <i class="bi bi-list mobile-nav-toggle"></i>
       </nav><!-- .navbar -->
@@ -146,48 +146,50 @@
     <!-- ====== Our Fund ======= -->
     <section id="graph" class="section-bg">
       <div class="container" data-aos="fade-up">
-        <div class="section-title" data-aos="fade-up" style="padding-bottom: 10px;">
+        <div class="section-title">
           <h2>Our Fund</h2>
         </div>
 
-        <div style="text-align: center;">
-          <div class="graph">
-            <canvas id="aum_amount">
-
-            </canvas>
+        <div class="row">
+          <div class="col-lg-6 mb-4">
+            <div class="fund-card">
+              <h3 data-i18n="fund-aum">Total AUM</h3>
+              <p data-i18n="fund-unit">&#8361; billion, 2015&ndash;2023</p>
+              <div class="fund-chart"><canvas id="aum_amount" role="img"></canvas></div>
+            </div>
           </div>
-          <div class="graph">
-          <canvas id="invested_amount">
-
-          </canvas>
+          <div class="col-lg-6 mb-4">
+            <div class="fund-card">
+              <h3 data-i18n="fund-invested">Total Investments</h3>
+              <p data-i18n="fund-unit">&#8361; billion, 2015&ndash;2023</p>
+              <div class="fund-chart"><canvas id="invested_amount" role="img"></canvas></div>
+            </div>
           </div>
         </div>
-        <div class="services">
-          <div class="row">
-            <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-3 mb-lg-0" data-aos="fade-up">
-              <div class="icon-box icon-box-blue">
-                <h4 class="title">&#8361; <span class="count">443</span> Billion+ AUM</h4>
-              </div>
+        <div class="row">
+          <div class="col-6 col-lg-3 mb-4">
+            <div class="fund-card fund-stat">
+              <span class="value count" data-i18n="stat-aum-value">&#8361;443 Billion+</span>
+              <span class="label" data-i18n="stat-aum">AUM</span>
             </div>
-
-            <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-3 mb-lg-0" data-aos="fade-up" data-aos-delay="300">
-              <div class="icon-box icon-box-blue">
-                <h4 class="title">&#8361; <span class="count">360</span> Billion+ Investments</h4>
-              </div>
+          </div>
+          <div class="col-6 col-lg-3 mb-4">
+            <div class="fund-card fund-stat">
+              <span class="value count" data-i18n="stat-invested-value">&#8361;360 Billion+</span>
+              <span class="label" data-i18n="stat-invested">Investments</span>
             </div>
-
-            <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-3 mb-lg-0" data-aos="fade-up" data-aos-delay="200">
-              <div class="icon-box icon-box-blue">
-                <h4 class="title"><span class="count">29</span>+ IPOs & Exits</h4>
-              </div>
+          </div>
+          <div class="col-6 col-lg-3 mb-4">
+            <div class="fund-card fund-stat">
+              <span class="value count" data-i18n="stat-exits-value">29+</span>
+              <span class="label" data-i18n="stat-exits">IPOs &amp; Exits</span>
             </div>
-
-            <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-3 mb-lg-0" data-aos="fade-up" data-aos-delay="300">
-              <div class="icon-box icon-box-blue">
-                <h4 class="title"><span class="count">10</span> Unicorns</h4>
-              </div>
+          </div>
+          <div class="col-6 col-lg-3 mb-4">
+            <div class="fund-card fund-stat">
+              <span class="value count" data-i18n="stat-unicorns-value">10</span>
+              <span class="label" data-i18n="stat-unicorns">Unicorns</span>
             </div>
-
           </div>
         </div>
       </div>
@@ -228,7 +230,7 @@
             </div><!-- End testimonial item -->
             <div class="swiper-slide">
               <div class="testimonial-item">
-                <img src="assets/img/logo/carver_korea.png" class="rounded mx-auto d-block" alt="cafe 24">
+                <img src="assets/img/logo/carver_korea.png" class="rounded mx-auto d-block" alt="Carver Korea">
                 <img src="assets/img/logo/neofect.png" class="rounded mx-auto d-block" alt="Neofect">
                 <img src="assets/img/logo/royalcrow.png" class="rounded mx-auto d-block" alt="RoyalCrow">
               </div>
@@ -420,7 +422,7 @@
 
           <div class="col-lg-3 col-md-6 portfolio-item filter-lifestyle">
             <div class="portfolio-wrap">
-              <img src="assets/img/logo/carver_korea.png" class="rounded mx-auto d-block" alt="cafe 24">
+              <img src="assets/img/logo/carver_korea.png" class="rounded mx-auto d-block" alt="Carver Korea">
 <!--              <div class="portfolio-info">-->
 <!--                <h4>Carver Korea</h4>-->
 <!--                <p>Carver Korea is...</p>-->
@@ -891,39 +893,6 @@
 
           <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
             <div class="member">
-              <img src="assets/img/people/dongwook_park.jpg" class="img-fluid" alt="Dongwook Park">
-              <div class="member-info">
-                <div class="member-info-content">
-                  <h4 data-i18n="ed1">Park, Dong-Wook</h4>
-                  <span data-i18n="ed">Executive Director</span>
-                </div>
-
-                <div class="member-info-detail">
-                  <h5 data-i18n="mif">
-                    Major Investment field
-                  </h5>
-                  <span data-i18n="ed1-field">
-                  ICT, Fintech
-                  </span>
-                  <h5 data-i18n="major-track">
-                    Major Investment Company
-                  </h5>
-                  <span data-i18n="ed1-track">
-                  KCD, Musicow, Guhada, TXR Robotics, Everspin, Rabbit Care(Thai)
-                  </span>
-                  <h5 data-i18n="major-career">
-                    Major career
-                  </h5>
-                  <span data-i18n="ed1-career">
-                  KoFC, Korea EXIM, K-Growth
-                  </span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="member">
               <img src="assets/img/people/jeeho_yang.jpg" class="img-fluid" alt="Jeeho Yang">
               <div class="member-info">
                 <div class="member-info-content">
@@ -981,6 +950,38 @@
                   </h5>
                   <span data-i18n="director1-career">
                   Daewoong Pharmaceutical, Boryung Pharmaceutical
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="member">
+              <img src="assets/img/people/jiwoo_yeo.jpg" class="img-fluid" alt="Jiwoo Yeo">
+              <div class="member-info">
+                <div class="member-info-content">
+                  <h4 data-i18n="ed4">Yeo, Jiwoo</h4>
+                  <span data-i18n="ed">Executive Director</span>
+                </div>
+                <div class="member-info-detail">
+                  <h5 data-i18n="mif">
+                    Major Investment field
+                  </h5>
+                  <span data-i18n="ed4-field">
+                  Bio, Healthcare
+                  </span>
+                  <h5 data-i18n="major-track">
+                    Major Track
+                  </h5>
+                  <span data-i18n="ed4-track">
+                  MBT, INNOVO Therapeutics, YKMC
+                  </span>
+                  <h5 data-i18n="major-career">
+                    Major career
+                  </h5>
+                  <span data-i18n="ed4-career">
+                  Gntech Venture, DONG-A PHARM.
                   </span>
                 </div>
               </div>
@@ -1155,30 +1156,30 @@
 
           <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
             <div class="member">
-              <img src="assets/img/people/myungjin_kim.jpg" class="img-fluid" alt="Myungjin Kim">
+              <img src="assets/img/people/sunhwan_kim.jpg" class="img-fluid" alt="Sunhwan Kim">
               <div class="member-info">
                 <div class="member-info-content">
-                  <h4 data-i18n="tm2">Kim, Myungjin</h4>
-                  <span data-i18n="gm">General Manager</span>
+                  <h4 data-i18n="tm7">Kim, Sunhwan</h4>
+                  <span data-i18n="tm">Manager</span>
                 </div>
                 <div class="member-info-detail">
                   <h5 data-i18n="mif">
                     Major Investment field
                   </h5>
-                  <span data-i18n="tm2-field">
-                  Bio, Healthcare, LifeStyle
+                  <span data-i18n="tm7-field">
+                  DeepTech, Materials-Parts-Equipment, ICT
                   </span>
                   <h5 data-i18n="major-track">
                     Major Track
                   </h5>
-                  <span data-i18n="tm2-track">
-                  Goodoc, BeBridge (Slid), Immunabs
+                  <span data-i18n="tm7-track">
+                  Persona AI, Supergate, BENOW
                   </span>
                   <h5 data-i18n="major-career">
                     Major career
                   </h5>
-                  <span data-i18n="tm2-career">
-                  AMsciences, CAUH(Chung-ang University Hospital), SNUH(Seoul National University Hospital)
+                  <span data-i18n="tm7-career">
+                  SJM Investment, V Asset Management
                   </span>
                 </div>
               </div>
@@ -1375,8 +1376,8 @@
           </ul>
           <ul>
             <li data-aos="fade-up">
-              <i class="bx bx-error-circle icon-help"></i><a data-bs-toggle="collapse" class="collapsed" data-bs-target="#notice-list-2">외부감사인 선임 공고 (2019-02-15) <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
-              <div id="notice-list-2" class="collapse" data-bs-parent=".faq-list">
+              <i class="bx bx-error-circle icon-help"></i><a data-bs-toggle="collapse" class="collapsed" data-bs-target="#notice-list-3">외부감사인 선임 공고 (2019-02-15) <i class="bx bx-chevron-down icon-show"></i><i class="bx bx-chevron-up icon-close"></i></a>
+              <div id="notice-list-3" class="collapse" data-bs-parent=".faq-list">
                 <p style="text-align: center; white-space: pre-wrap;">
 『주식회사의 외부감사에 관한 법률』 제4조 및 동법 시행령 제3조의2에 의거하여 아래와 같이 외부감사인을 선임하였음을 공고합니다.
 
@@ -1435,9 +1436,9 @@
 <!--                <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>-->
 <!--                <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>-->
 <!--                <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>-->
-                <a href="mailto:tips@dtni.co.kr" class="email"><i class="bx bx-mail-send"></i></a>
-                <a href="mailto:tax@dtni.co.kr" class="email"><i class="bx bx-mail-send"></i></a>
-                <a href="https://www.linkedin.com/company/dtni/" class="linkedin" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin"></i></a>
+                <a href="mailto:tips@dtni.co.kr" class="email" title="tips@dtni.co.kr" aria-label="Email tips@dtni.co.kr"><i class="bx bx-mail-send"></i></a>
+                <a href="mailto:tax@dtni.co.kr" class="email" title="tax@dtni.co.kr" aria-label="Email tax@dtni.co.kr"><i class="bx bx-mail-send"></i></a>
+                <a href="https://www.linkedin.com/company/dtni/" class="linkedin" title="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bx bxl-linkedin"></i></a>
               </div>
             </div>
           </div>
@@ -1462,7 +1463,6 @@
               <li><i class="bx bx-link-external"></i> <a href="https://dtnc.vn/" target="_blank" rel="noopener noreferrer">Dt&C VINA</a></li>
               <li><i class="bx bx-link-external"></i> <a href="http://dc-japan.jp/" target="_blank" rel="noopener noreferrer">DCJ</a></li>
               <li><i class="bx bx-link-external"></i> <a href="http://www.safesoft.co.kr/" target="_blank" rel="noopener noreferrer">SafeSoft</a></li>
-              <li><i class="bx bx-link-external"></i> <a href="http://lab-t.net/" target="_blank" rel="noopener noreferrer">LAB-T</a></li>
             </ul>
           </div>
 
@@ -1477,7 +1477,7 @@
     </div>
   </footer><!-- End Footer -->
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" aria-label="Back to top" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.3.0/chart.min.js" integrity="sha512-yadYcDSJyQExcKhjKSQOkBKy2BLDoW6WnnGXCAkCoRlpHGpYuVuBqGObf3g/TdB86sSbss1AOP4YlGSb6EKQPg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
@@ -1494,153 +1494,143 @@
     var myModal = new bootstrap.Modal(document.getElementById('important-notice'), {})
     myModal.show();
 
-    // ---- Fund growth charts (brand blue, gradient bars + smooth trend) ----
+    // ---- Fund growth charts ----
+    // Amounts are in KRW 100 million (억원). Korean shows them as they are, English in KRW billion.
+    // Both charts share one scale so their bars can be compared.
     var FUND_YEARS = ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023'];
+    var FUND_FORMATS = {
+      'ko': {
+        divisor: 1,
+        value: function (v) { return v.toLocaleString('ko-KR'); },
+        tooltip: function (v) { return v.toLocaleString('ko-KR') + '억원'; }
+      },
+      'en-US': {
+        divisor: 10,
+        value: function (v) { return v.toFixed(1); },
+        tooltip: function (v) { return '\u20a9' + v.toFixed(1) + ' billion'; }
+      }
+    };
+    var fundFormat;
+    var reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    Chart.defaults.font.family = '"Open Sans", "Malgun Gothic", sans-serif';
+    Chart.defaults.color = '#605e5c';
 
-    // Vertical gradient for the bars: deep brand blue at the base -> airy blue at the top.
-    function barGradient(context) {
-      var chart = context.chart, ctx = chart.ctx, area = chart.chartArea;
-      if (!area) return 'rgba(39, 131, 214, 0.85)';
-      var g = ctx.createLinearGradient(0, area.bottom, 0, area.top);
-      g.addColorStop(0, 'rgba(23, 84, 147, 0.95)');
-      g.addColorStop(1, 'rgba(93, 173, 236, 0.80)');
-      return g;
-    }
+    // Prints the value above the most recent bar only; the axis and tooltip carry the rest.
+    var latestValueLabel = {
+      id: 'latestValueLabel',
+      afterDatasetsDraw: function (chart) {
+        var bars = chart.getDatasetMeta(0).data, bar = bars[bars.length - 1], ctx = chart.ctx;
+        if (!bar) return;
+        var text = fundFormat.value(chart.data.datasets[0].data[bars.length - 1]);
+        ctx.save();
+        ctx.font = '600 14px ' + Chart.defaults.font.family;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'bottom';
+        // White edge keeps the number readable where it crosses a gridline.
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 5;
+        ctx.lineJoin = 'round';
+        ctx.strokeText(text, bar.x, bar.y - 6);
+        ctx.fillStyle = '#323130';
+        ctx.fillText(text, bar.x, bar.y - 6);
+        ctx.restore();
+      }
+    };
 
-    // Soft area wash under the trend line.
-    function areaGradient(context) {
-      var chart = context.chart, ctx = chart.ctx, area = chart.chartArea;
-      if (!area) return 'rgba(39, 131, 214, 0.06)';
-      var g = ctx.createLinearGradient(0, area.bottom, 0, area.top);
-      g.addColorStop(0, 'rgba(39, 131, 214, 0.00)');
-      g.addColorStop(1, 'rgba(39, 131, 214, 0.16)');
-      return g;
-    }
-
-    function growthChart(canvasId, title, barData, trendData, arrowRotation) {
-      var el = document.getElementById(canvasId);
-      return new Chart(el, {
+    function growthChart(canvasId, amounts) {
+      var chart = new Chart(document.getElementById(canvasId), {
         type: 'bar',
         data: {
           labels: FUND_YEARS,
-          datasets: [
-            {
-              // Yearly value — the hero of the chart.
-              data: barData,
-              backgroundColor: barGradient,
-              hoverBackgroundColor: barGradient,
-              borderWidth: 0,
-              borderRadius: 8,
-              borderSkipped: false,
-              maxBarThickness: 44,
-              categoryPercentage: 0.72,
-              barPercentage: 0.92,
-              order: 2
-            },
-            {
-              // Smooth growth trend line ending in an upward arrow.
-              data: trendData,
-              type: 'line',
-              borderColor: '#134066',
-              backgroundColor: areaGradient,
-              fill: true,
-              tension: 0.4,
-              borderWidth: 3,
-              order: 1,
-              pointRadius: [0, 0, 0, 0, 0, 0, 0, 0, 7],
-              pointHoverRadius: [0, 0, 0, 0, 0, 0, 0, 0, 7],
-              pointBackgroundColor: '#134066',
-              pointBorderColor: '#ffffff',
-              pointBorderWidth: 2,
-              pointStyle: 'triangle',
-              pointRotation: arrowRotation
-            }
-          ]
+          datasets: [{
+            data: [],
+            backgroundColor: '#106ebe',
+            hoverBackgroundColor: '#0c5494',
+            borderRadius: 4,
+            maxBarThickness: 24
+          }]
         },
+        plugins: [latestValueLabel],
         options: {
           responsive: true,
-          maintainAspectRatio: true,
-          layout: { padding: { top: 12 } },
-          animation: { duration: 1400, easing: 'easeOutQuart' },
+          maintainAspectRatio: false,
+          layout: { padding: { top: 24, right: 12 } },
+          interaction: { mode: 'index', intersect: false },
+          animation: reducedMotion ? false : { duration: 600, easing: 'easeOutQuart' },
           plugins: {
             legend: { display: false },
-            title: {
-              display: true,
-              text: title,
-              position: 'top',
-              color: '#16324f',
-              font: { size: 22, weight: '600' },
-              padding: { bottom: 18 }
-            },
-            tooltip: { enabled: false }
+            tooltip: {
+              backgroundColor: '#323130',
+              displayColors: false,
+              padding: 10,
+              cornerRadius: 4,
+              callbacks: {
+                label: function (item) { return fundFormat.tooltip(item.parsed.y); }
+              }
+            }
           },
           scales: {
             y: {
-              beginAtZero: true,
-              ticks: { display: false },
-              grid: { display: false, drawBorder: false }
+              min: 0,
+              ticks: { padding: 8 },
+              grid: { color: '#e5e4e2', drawBorder: false, drawTicks: false }
             },
-            x: {
-              grid: { display: false, drawBorder: false },
-              ticks: { color: '#8a97a6', font: { size: 12 } }
-            }
+            x: { ticks: { maxRotation: 0 }, grid: { display: false, drawBorder: false } }
           }
         }
       });
+      chart.fundAmounts = amounts;
+      return chart;
     }
 
-    growthChart(
-      'aum_amount', 'Total AUM',
-      [380, 1200, 1700, 1850, 1850, 2500, 3032, 3330, 3954],
-      [380, 700, 1200, 1700, 1850, 2500, 2900, 3400, 3900],
-      60
-    );
-    growthChart(
-      'invested_amount', 'Total Investments',
-      [80, 300, 550, 810, 1300, 1640, 2098, 2554, 2718],
-      [80, 300, 550, 810, 1300, 1640, 2098, 2554, 2700],
-      85
-    );
+    var fundCharts = [
+      growthChart('aum_amount', [380, 1200, 1700, 1850, 1850, 2500, 3032, 3330, 3954]),
+      growthChart('invested_amount', [80, 300, 550, 810, 1300, 1640, 2098, 2554, 2718])
+    ];
 
-    //retrieve all counters from body
-    let counters = document.getElementsByClassName('count');
+    // Redraws both charts in the given language. Call after the page text has been translated.
+    function showFundCharts(lang) {
+      fundFormat = FUND_FORMATS[lang];
+      fundCharts.forEach(function (chart) {
+        var values = chart.fundAmounts.map(function (v) { return v / fundFormat.divisor; });
+        var card = chart.canvas.closest('.fund-card');
+        chart.data.datasets[0].data = values;
+        chart.options.scales.y.max = 4000 / fundFormat.divisor;
+        chart.options.scales.y.ticks.stepSize = 1000 / fundFormat.divisor;
+        chart.canvas.setAttribute('aria-label',
+          card.querySelector('h3').textContent + ' (' + card.querySelector('p').textContent + '): ' +
+          FUND_YEARS.map(function (year, i) { return year + ' ' + fundFormat.value(values[i]); }).join(', '));
+        chart.update('none');
+      });
+    }
 
-    //retrieve all counter value
-    let vals = Array.from(counters).map(x => Number(x.innerHTML));
+    // Matches the English text in the page until (or in case) the translation does not load.
+    showFundCharts('en-US');
 
-    //convert counters element collection to an array
-    counters = Array.from(counters);
-
-    //loop through all counters
-    counters.forEach(el => {
-      //set counter to 0
-      el.innerHTML = '0';
-      //set 'internal' counter to 0 -> obviously this isn't super efficient
-      //could be faster if you used an array instead
-      el.counter = 0;
+    // Canvas text does not redraw by itself once the web font arrives.
+    if (document.fonts) document.fonts.ready.then(function () {
+      fundCharts.forEach(function (chart) { chart.update('none'); });
     });
 
-    //execute this function as often as possible using requestAnimationFrame()
-    let update = () => {
-      let stopper = true;
-      //loop through all counters
-      counters.forEach((el, i) => {
-        //add one to 'internal counter'
-        stopper &= vals[i] < el.counter;
-        if (vals[i] > 3 && (el.counter < (vals[i]-3))) {
-          el.counter += 3;
-        } else {
-          el.counter += 1;
-        }
-        //update counter display value min(max, currentVal + 1)
-        el.innerHTML = Math.min(vals[i], el.counter);
+    // Counts each figure up to the number in its text, once, after the first translation.
+    var countFrame = null, counted = false;
+    function countUp() {
+      if (counted || reducedMotion) return;
+      counted = true;
+      var items = Array.from(document.getElementsByClassName('count')).map(function (el) {
+        return { el: el, text: el.textContent, target: Number(el.textContent.match(/[\d,]+/)[0].replace(/,/g, '')) };
       });
-
-      if (!stopper) {
-        requestAnimationFrame(update);
+      var start = performance.now();
+      function step(now) {
+        var progress = Math.min(1, (now - start) / 1500);
+        items.forEach(function (item) {
+          item.el.textContent = progress === 1 ? item.text :
+            item.text.replace(/[\d,]+/, Math.round(item.target * progress).toLocaleString('en-US'));
+        });
+        countFrame = progress < 1 ? requestAnimationFrame(step) : null;
       }
+      countFrame = requestAnimationFrame(step);
     }
-    update();
 
     var languages = ['ko', 'en-US']
     var curLang = languages[0]
@@ -1680,6 +1670,8 @@
     }
 
     function processLangDocument() {
+      cancelAnimationFrame(countFrame);
+      document.documentElement.lang = curLang;
       var tags = document.querySelectorAll('span,a,li,h1,h2,h3,h4,h5,h6,p')
       Array.from(tags).forEach(function(value, index) {
         var key = value.dataset.i18n;
@@ -1687,6 +1679,8 @@
           value.innerText = langDocument[curLang][key];
         }
       })
+      showFundCharts(curLang);
+      countUp();
       if (curLang === languages[0])  {
         curLang = languages[1];
       } else {

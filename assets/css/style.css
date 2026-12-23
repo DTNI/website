@@ -9,22 +9,22 @@
 # General
 --------------------------------------------------------------*/
 body {
-  font-family: "Open Sans", sans-serif;
+  font-family: "Open Sans", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   color: #444444;
 }
 
 a {
-  color: #2783d6;
+  color: #106ebe;
   text-decoration: none;
 }
 
 a:hover {
-  color: #2783d6;
+  color: #106ebe;
   text-decoration: none;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: "Raleway", sans-serif;
+  font-family: "Raleway", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   /* Disable weird oldstyle numeral of Raleway */
   font-variant-numeric: lining-nums;
   -moz-font-feature-settings:"lnum" 1;
@@ -45,7 +45,7 @@ h1, h2, h3, h4, h5, h6 {
   right: 15px;
   bottom: 15px;
   z-index: 996;
-  background: #2783d6;
+  background: #106ebe;
   width: 40px;
   height: 40px;
   border-radius: 4px;
@@ -59,7 +59,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .back-to-top:hover {
-  background: #21cfaf;
+  background: #0c5494;
   color: #fff;
 }
 
@@ -165,7 +165,7 @@ h1, h2, h3, h4, h5, h6 {
   height: 2px;
   bottom: 3px;
   left: 0;
-  background-color: #2783d6;
+  background-color: #106ebe;
   visibility: hidden;
   width: 0px;
   transition: all 0.3s ease-in-out 0s;
@@ -212,7 +212,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .navbar .dropdown ul a:hover, .navbar .dropdown ul .active:hover, .navbar .dropdown ul li:hover > a {
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .navbar .dropdown:hover > ul {
@@ -305,11 +305,11 @@ h1, h2, h3, h4, h5, h6 {
 .navbar-mobile a {
   padding: 10px 20px;
   font-size: 15px;
-  color: #015eb1;
+  color: #106ebe;
 }
 
 .navbar-mobile a:hover, .navbar-mobile .active, .navbar-mobile li:hover > a {
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .navbar-mobile .getstarted {
@@ -341,7 +341,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .navbar-mobile .dropdown ul a:hover, .navbar-mobile .dropdown ul .active:hover, .navbar-mobile .dropdown ul li:hover > a {
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .navbar-mobile .dropdown > .dropdown-active {
@@ -395,7 +395,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 #hero .btn-get-started {
-  font-family: "Raleway", sans-serif;
+  font-family: "Raleway", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   /* Disable weird oldstyle numeral of Raleway */
   font-variant-numeric: lining-nums;
   -moz-font-feature-settings:"lnum" 1;
@@ -418,8 +418,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 #hero .btn-get-started:hover {
-  border-color: #2783d6;
-  background: #2783d6;
+  border-color: #106ebe;
+  background: #106ebe;
 }
 
 @media (min-width: 1024px) {
@@ -456,7 +456,7 @@ section {
 }
 
 .section-bg {
-  background-color: #f2f9f8;
+  background-color: #f8f9fa;
 }
 
 .section-title {
@@ -469,7 +469,7 @@ section {
   font-weight: 300;
   margin-bottom: 20px;
   padding-bottom: 0;
-  color: #015eb1;
+  color: #106ebe;
 }
 
 .section-title p {
@@ -542,7 +542,7 @@ section {
 .about h3 {
   font-weight: 400;
   font-size: 34px;
-  color: #015eb1;
+  color: #106ebe;
 }
 
 .about .icon-box {
@@ -552,14 +552,14 @@ section {
 .about .icon-box i {
   font-size: 48px;
   float: left;
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .about .icon-box h4 {
   font-size: 22px;
   font-weight: 500;
   margin-left: 60px;
-  color: #015eb1;
+  color: #106ebe;
 }
 
 .about .icon-box p {
@@ -590,7 +590,7 @@ section {
   display: block;
   font-size: 24px;
   font-weight: 400;
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .steps .content-item h4 {
@@ -598,7 +598,7 @@ section {
   font-weight: 400;
   padding: 0;
   margin: 20px 0;
-  color: #015eb1;
+  color: #106ebe;
 }
 
 .steps .content-item p {
@@ -625,11 +625,11 @@ section {
   border: 0;
   padding: 20px;
   transition: 0.3s;
-  color: #015eb1;
+  color: #106ebe;
 }
 
 .features .nav-link:hover {
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .features .nav-link h4 {
@@ -647,7 +647,7 @@ section {
 }
 
 .features .nav-link.active h4 {
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .features .tab-pane.active {
@@ -784,11 +784,11 @@ section {
   height: 12px;
   background-color: #fff;
   opacity: 1;
-  border: 1px solid #2783d6;
+  border: 1px solid #106ebe;
 }
 
 .testimonials .swiper-pagination .swiper-pagination-bullet-active {
-  background-color: #2783d6;
+  background-color: #106ebe;
 }
 
 /*--------------------------------------------------------------
@@ -804,7 +804,7 @@ section {
   list-style: none;
   text-align: center;
   background: #fff;
-  box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e4e2;
   border-radius: 50px;
   padding: 8px 20px;
 }
@@ -823,7 +823,7 @@ section {
 }
 
 .portfolio #portfolio-flters li:hover, .portfolio #portfolio-flters li.filter-active {
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .portfolio #portfolio-flters li:last-child {
@@ -974,11 +974,11 @@ section {
   height: 12px;
   background-color: #fff;
   opacity: 1;
-  border: 1px solid #2783d6;
+  border: 1px solid #106ebe;
 }
 
 .portfolio-details .portfolio-details-slider .swiper-pagination .swiper-pagination-bullet-active {
-  background-color: #2783d6;
+  background-color: #106ebe;
 }
 
 .portfolio-details .portfolio-info {
@@ -1023,7 +1023,8 @@ section {
 --------------------------------------------------------------*/
 .team .member {
   text-align: center;
-  margin-bottom: 20px;
+  max-width: 254px;
+  margin: 0 auto 20px 0;
   /*background: #343a40;*/
   position: relative;
   overflow: hidden;
@@ -1068,7 +1069,7 @@ section {
 .team .member .member-info-detail {
   position: absolute;
   bottom: 0;
-  padding-left: 10px;
+  padding: 0 10px;
   text-align: left;
 }
 
@@ -1084,7 +1085,7 @@ section {
   font-size: 12px;
   color: #fff;
   padding-left: 10px;
-  padding-bottom: 10px;
+  padding-bottom: 4px;
 }
 
 .team .member .social {
@@ -1106,7 +1107,7 @@ section {
 }
 
 .team .member .social a:hover {
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .team .member .social i {
@@ -1115,7 +1116,7 @@ section {
 }
 
 .team .member:hover .member-info {
-  background: linear-gradient(0deg, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.8) 20%, rgba(0, 212, 255, 0) 100%);
+  background: rgba(24, 24, 24, 0.8);
   opacity: 1;
   transition: 0.4s;
 }
@@ -1149,14 +1150,15 @@ section {
 .faq .faq-list li {
   padding: 20px;
   background: #fff;
-  border-radius: 4px;
+  border: 1px solid #e5e4e2;
+  border-radius: 8px;
   position: relative;
 }
 
 .faq .faq-list a {
   display: block;
   position: relative;
-  font-family: "Poppins", sans-serif;
+  font-family: "Poppins", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
   font-size: 16px;
   line-height: 24px;
   font-weight: 500;
@@ -1170,7 +1172,7 @@ section {
   position: absolute;
   right: 0;
   left: 20px;
-  color: #2988de;
+  color: #106ebe;
 }
 
 .faq .faq-list .icon-show, .faq .faq-list .icon-close {
@@ -1194,7 +1196,7 @@ section {
 }
 
 .faq .faq-list a.collapsed:hover {
-  color: #2783d6;
+  color: #106ebe;
 }
 
 .faq .faq-list a.collapsed .icon-show {
@@ -1218,16 +1220,17 @@ section {
   padding: 30px;
   width: 100%;
   background: #fff;
-  box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e4e2;
+  border-radius: 8px;
 }
 
 .contact .info i {
   font-size: 20px;
-  color: #2783d6;
+  color: #106ebe;
   float: left;
   width: 44px;
   height: 44px;
-  background: #e1f0ee;
+  background: #e7f0f8;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1272,12 +1275,12 @@ section {
 }
 
 .contact .info .social-links a:hover {
-  background: #2783d6;
+  background: #106ebe;
   color: #fff;
 }
 
 .contact .info .email:hover i, .contact .info .address:hover i, .contact .info .phone:hover i {
-  background: #2783d6;
+  background: #106ebe;
   color: #fff;
 }
 
@@ -1349,7 +1352,7 @@ section {
 }
 
 .contact .php-email-form button[type="submit"] {
-  background: #2783d6;
+  background: #106ebe;
   border: 0;
   padding: 10px 24px;
   color: #fff;
@@ -1358,7 +1361,7 @@ section {
 }
 
 .contact .php-email-form button[type="submit"]:hover {
-  background: #22d8b6;
+  background: #0c5494;
 }
 
 @-webkit-keyframes animate-loading {
@@ -1390,8 +1393,8 @@ section {
 }
 
 #footer .footer-top {
-  background: #0c1817;
-  border-bottom: 1px solid #18302c;
+  background: #181818;
+  border-bottom: 1px solid #262626;
   padding: 60px 0 30px 0;
 }
 
@@ -1418,7 +1421,7 @@ section {
 #footer .footer-top .social-links a {
   font-size: 18px;
   display: inline-block;
-  background: #1c3733;
+  background: #323130;
   color: #fff;
   line-height: 1;
   padding: 8px 0;
@@ -1431,7 +1434,7 @@ section {
 }
 
 #footer .footer-top .social-links a:hover {
-  background: #2783d6;
+  background: #106ebe;
   color: #fff;
   text-decoration: none;
 }
@@ -1479,7 +1482,7 @@ section {
 }
 
 #footer .footer-top .footer-links ul a:hover {
-  color: #34dfbf;
+  color: #338cdd;
 }
 
 #footer .footer-top .footer-newsletter form {
@@ -1505,14 +1508,14 @@ section {
   background: none;
   font-size: 16px;
   padding: 0 20px;
-  background: #2783d6;
+  background: #106ebe;
   color: #fff;
   transition: 0.3s;
   border-radius: 0 4px 4px 0;
 }
 
 #footer .footer-top .footer-newsletter form input[type="submit"]:hover {
-  background: #14806c;
+  background: #0c5494;
 }
 
 #footer .copyright {
@@ -1538,12 +1541,12 @@ section {
 .timeline::after {
   content: '';
   position: absolute;
-  width: 6px;
-  background-color: white;
+  width: 2px;
+  background-color: #e5e4e2;
   top: 0;
   bottom: 0;
   left: 50%;
-  margin-left: -3px;
+  margin-left: -1px;
   z-index: 0;
 }
 
@@ -1563,14 +1566,14 @@ section {
   height: 25px;
   right: -12.5px;
   background-color: white;
-  border: 4px solid #2783d6;
+  border: 4px solid #106ebe;
   top: 15px;
   border-radius: 50%;
   z-index: 1;
 }
 
 .timeline-content > h2 {
-  color: #2783d6;
+  color: #106ebe;
 }
 
 /* Place the container to the left */
@@ -1583,34 +1586,6 @@ section {
   left: 50%;
 }
 
-/* Add arrows to the left container (pointing right) */
-.timeline-left::before {
-  content: " ";
-  height: 0;
-  position: absolute;
-  top: 22px;
-  width: 0;
-  z-index: 1;
-  right: 30px;
-  border: medium solid white;
-  border-width: 10px 0 10px 10px;
-  border-color: transparent transparent transparent white;
-}
-
-/* Add arrows to the right container (pointing left) */
-.timeline-right::before {
-  content: " ";
-  height: 0;
-  position: absolute;
-  top: 22px;
-  width: 0;
-  z-index: 1;
-  left: 30px;
-  border: medium solid white;
-  border-width: 10px 10px 10px 0;
-  border-color: transparent white transparent transparent;
-}
-
 /* Fix the circle for containers on the right side */
 .timeline-right::after {
   left: -12.5px;
@@ -1621,31 +1596,58 @@ section {
   padding: 20px 30px;
   background-color: white;
   position: relative;
-  border-radius: 6px;
+  border: 1px solid #e5e4e2;
+  border-radius: 8px;
 }
 
-.graph {
-  display: inline-block;
-  width: 45%;
-  max-height: 300px;
+/* Our Fund */
+.fund-card {
+  height: 100%;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e5e4e2;
+  border-radius: 8px;
 }
 
-
-.services .icon-box-pink .title {
-  color: #ff689b;
+.fund-card h3 {
+  margin: 0 0 4px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #323130;
 }
 
-.services .icon-box-cyan .title {
-  color: #3fcdc7;
+.fund-card p {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+  color: #605e5c;
 }
 
-.services .icon-box-green .title {
-  color: #41cf2e;
+.fund-chart {
+  position: relative;
+  height: 280px;
 }
 
-.services .icon-box-blue .title .count {
-  color: #2783d6;
+.fund-stat .value {
+  display: block;
   font-size: 24px;
+  font-weight: 700;
+  color: #106ebe;
+}
+
+.fund-stat .label {
+  display: block;
+  font-size: 14px;
+  color: #605e5c;
+}
+
+@media (max-width: 576px) {
+  .fund-card {
+    padding: 16px;
+  }
+
+  .fund-stat .value {
+    font-size: 18px;
+  }
 }
 
 /* Media queries - Responsive timeline on screens less than 600px wide */
@@ -1662,14 +1664,6 @@ section {
     padding-right: 25px;
   }
 
-  /* Make sure that all arrows are pointing leftwards */
-  .timeline-container::before {
-    left: 60px;
-    border: medium solid white;
-    border-width: 10px 10px 10px 0;
-    border-color: transparent white transparent transparent;
-  }
-
   /* Make sure all circles are at the same spot */
   .timeline-left::after, .timeline-right::after {
     left: 15px;
@@ -1678,11 +1672,5 @@ section {
   /* Make all right containers behave like the left ones */
   .timeline-right {
     left: 0;
-  }
-
-  .graph {
-    display: inline-block;
-    width: 100%;
-    max-height: 100%;
   }
 }
